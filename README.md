@@ -1,41 +1,38 @@
-# Hi, I'm Daisy Prakash
+<h1 align="center">Hi, I’m Daisy Prakash 👋</h1>
 
-I'm a software engineer at Google based in Bengaluru, India. My work spans
-Google Kubernetes Engine (GKE), infrastructure for AI agents, and tools that
-help engineers diagnose service reliability issues.
+<p align="center">
+  <strong>Software Engineer at Google</strong><br>
+  Backend systems · Kubernetes · AI infrastructure
+</p>
 
-I enjoy working across the stack, from designing backend APIs to building
-interfaces and figuring out how to deploy and operate the systems behind them.
+<p align="center">
+  <a href="https://github.com/Daisyprakash?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://in.linkedin.com/in/daisy-prakash-khoja"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge"></a>
+  <a href="https://leetcode.com/u/MAXXER_17/"><img alt="LeetCode profile" src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black"></a>
+</p>
+
+## What I work on
+
+I’m a mid-level software engineer at Google, based in Bengaluru. I work on **Google Kubernetes Engine (GKE)**, build **infrastructure for AI agents**, and develop **AI-assisted tools** that help engineers diagnose service reliability issues.
+
+Previously, at Sigma Infosolutions, I helped cut API response times by about **60%** on a syndication portal and **halved build times** for a .NET and React application.
 
 ## Selected projects
 
-### MindMetrics
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**MindMetrics**](https://github.com/Daisyprakash/MindMetrics) | Tracks SaaS subscriptions, revenue, and product usage in one dashboard | React · Node.js · Express · MongoDB |
+| [**AI Email Writer**](https://github.com/Daisyprakash/ai-email-writer) | Drafts emails from a short prompt and lets users choose the tone and length | Next.js · TypeScript · OpenAI API |
 
-A full-stack dashboard for tracking SaaS subscriptions, revenue, and usage.
-It brings customer and business metrics together in one interface. I built
-the frontend with React and the API with Node.js, Express, and MongoDB.
+## What I build with
 
-[View MindMetrics on GitHub](https://github.com/Daisyprakash/MindMetrics)
-
-### AI Email Writer
-
-A web app that turns a short description into an email draft. You can choose
-the tone and length, then regenerate or copy the result. I built it with
-Next.js, TypeScript, and the OpenAI API.
-
-[View AI Email Writer on GitHub](https://github.com/Daisyprakash/ai-email-writer)
-
-## What I work with
-
-- **Backend** — Go, Java, Spring Boot, Node.js, REST APIs
-- **Cloud and infrastructure** — Google Cloud, Kubernetes, Terraform, Docker
-- **Web and data** — TypeScript, React, Next.js, PostgreSQL, MongoDB
+- **Backend** · Go, Java, Spring Boot, Node.js, REST APIs
+- **Cloud and infrastructure** · Google Cloud, Kubernetes, Terraform, Docker
+- **Web and data** · TypeScript, React, Next.js, PostgreSQL, MongoDB
 
 ## Competitive programming
 
-Competitive programming shaped how I approach problems. I ranked 339th in the
-2021 ICPC India preliminaries, earned 5 stars on CodeChef, and reached Knight
-on LeetCode. I still enjoy working through a problem, testing the edge cases,
-and seeing how much simpler I can make the solution.
-
-[Browse my LeetCode solutions](https://github.com/Daisyprakash/Leetcode-solutions)
+- [**LeetCode**](https://leetcode.com/u/MAXXER_17/) · Knight, 785 problems solved · [Browse my solutions on GitHub](https://github.com/Daisyprakash/Leetcode-solutions)
+- [**Codeforces**](https://codeforces.com/profile/MAXXER_17) · Specialist
+- [**CodeChef**](https://www.codechef.com/users/maxxer17) · 5★
+- **ICPC India 2021 prelims** · Ranked 339th
